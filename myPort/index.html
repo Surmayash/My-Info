@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Who's using Chrome?</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Product+Sans:wght@400;500;700&family=Roboto:wght@400;500;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="background-shapes">
+        <!-- SVG icons to replicate the floating Google-colored background shapes -->
+
+        <!-- Top Left Group -->
+        <svg class="shape tl-red" viewBox="0 0 100 50">
+            <path d="M0 0 L100 0 L70 25 L100 50 L0 50 Z" fill="#F28B82"></path>
+        </svg>
+        <div class="shape tl-square bg-gray"></div>
+        <div class="shape ml-circle bg-blue"></div>
+        <svg class="shape ml-triangle" viewBox="0 0 50 50">
+            <polygon points="0,0 50,25 0,50" fill="#E8EAED"></polygon>
+        </svg>
+
+        <!-- Bottom Left Group -->
+        <svg class="shape bl-yellow" viewBox="0 0 150 150">
+            <polygon points="50,0 150,0 100,75 150,150 50,150 0,75" fill="#FABB05"></polygon>
+        </svg>
+        <div class="shape bl-green-pill"></div>
+
+        <!-- Top Right Group -->
+        <svg class="shape tr-triangle" viewBox="0 0 50 50">
+            <polygon points="50,0 0,25 50,50" fill="#E8EAED"></polygon>
+        </svg>
+        <svg class="shape tr-yellow-hex" viewBox="0 0 100 100">
+            <polygon points="25,0 75,0 100,50 75,100 25,100 0,50" fill="#FABB05"></polygon>
+        </svg>
+
+        <!-- Mid Right Group -->
+        <div class="shape mr-green-pill"></div>
+        <svg class="shape mr-red" viewBox="0 0 100 50">
+            <path d="M0 25 L30 0 L100 0 L100 50 L30 50 Z" fill="#F28B82"></path>
+        </svg>
+        <div class="shape mr-square bg-gray"></div>
+
+        <!-- Bottom Right Group -->
+        <div class="shape br-blue-pill"></div>
+        <div class="shape br-blue-circle bg-blue"></div>
+    </div>
+
+    <div class="main-container">
+
+        <div class="profiles-container">
+                <img src="assets/images/home.png" alt="Yash Surma Profile" class="profile-img">
+        </div>
+
+        <h1>Hello! I'm Yash Surma</h1>
+        <p class="subtitle"><span style="color: #34A853;">Software Developer</span><br>I write code with logic in mind and passion in heart.</p>
+        
+        <a href="https://drive.google.com/file/d/1Q-Dc0au79Ho6kEod2gOLPB8CgmZx41Wa/view?usp=sharing" class="r-btn" style="text-decoration: none;">
+            Resume
+        </a>
+
+        <a href="#" class="r-btn contact-btn" id="contact-btn" style="text-decoration: none;">
+            Contact
+        </a>
+
+        <div class="social-links">
+            <a href="https://www.linkedin.com/in/yashsurma/" class="social-icon" aria-label="LinkedIn">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+            </a>
+            <a href="https://www.instagram.com/yashu_u_098/?igsh=a2Fwc3U1YzhzNDA4" class="social-icon" aria-label="Instagram">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+            </a>
+            <a href="https://github.com/Surmayash" class="social-icon" aria-label="GitHub">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+            </a>
+        </div>
+    </div>
+
+    <footer class="site-footer">
+        © 2026 yashsurma. All Rights Reserved.
+    </footer>
+
+    <!-- Contact Modal -->
+    <div id="contact-modal" class="modal">
+        <div class="modal-content">
+            <button id="close-modal" class="close-btn" aria-label="Close Contact">&times;</button>
+            <h2>Contact Me</h2>
+            <div class="contact-details">
+                <div class="contact-item">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ea4335" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                    <a href="mailto:surmayash@gmail.com">surmayash@gmail.com</a>
+                </div>
+                <div class="contact-item">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#34A853" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                    <a href="tel:+918458984187">+91 8458984187</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
